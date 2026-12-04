@@ -6,6 +6,39 @@ Eha'a guesses the emotion in a short clip from the speaker's face and voice. Upl
 optionally a separate audio file, to get one of seven emotions: anger, disgust, fear, happy, neutral,
 sad or surprise.
 
+## Demo
+
+<p align="center"><img src="docs/screenshots/demo.gif" width="560" alt="Choosing a video, waiting while features are extracted, and getting the emotion with its probabilities"></p>
+<p align="center"><sub>A real run on a 12-second clip. The ~95 seconds of feature extraction are sped up 16×.</sub></p>
+
+<table>
+  <tr>
+    <th>1. Choose a video</th>
+    <th>2. Face features (OpenFace)</th>
+    <th>3. Voice features (COVAREP)</th>
+    <th>4. Result</th>
+  </tr>
+  <tr valign="top">
+    <td><img src="docs/screenshots/3-file-chosen.png" alt="Upload form with a video chosen"></td>
+    <td><img src="docs/screenshots/4-processing-face.png" alt="Progress card: extracting face features"></td>
+    <td><img src="docs/screenshots/5-processing-voice.png" alt="Progress card: extracting voice features, with a timer"></td>
+    <td><img src="docs/screenshots/6-result.png" alt="Result: Happy, with a bar for each emotion and a face / voice / combined breakdown"></td>
+  </tr>
+</table>
+
+While it works, the page shows the current step and a running timer:
+
+<p align="center"><img src="docs/screenshots/processing.gif" width="548" alt="Spinner with the step name and an elapsed-time counter"></p>
+
+<details>
+<summary>More screenshots</summary>
+
+| Start page | Nothing chosen | On a phone |
+|---|---|---|
+| <img src="docs/screenshots/1-start.png" width="320" alt="Start page with the upload form"> | <img src="docs/screenshots/2-error-no-file.png" width="320" alt="Error message: choose a video, an audio file, or both"> | <img src="docs/screenshots/7-result-phone.png" width="180" alt="Result page at phone width"> |
+
+</details>
+
 ## How it works
 
 <p align="center"><img src="docs/architecture.svg" alt="Video goes through OpenFace and a face model, audio through COVAREP and a voice model; their probabilities are averaged into one of seven emotions"></p>
