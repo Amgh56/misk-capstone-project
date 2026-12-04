@@ -1,0 +1,6 @@
+.git
+tools/
+notebooks/
+**/__pycache__
+models/*.zip
+*.jpeg

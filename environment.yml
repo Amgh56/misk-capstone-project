@@ -1,0 +1,13 @@
+name: ehaa
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy=2.4.6          # same versions as models/config.json
+  - scikit-learn=1.6.1   # .joblib models only load reliably in the version they were saved with
+  - pandas
+  - scipy
+  - joblib
+  - ffmpeg
+  - fastapi
+  - uvicorn
+  - python-multipart

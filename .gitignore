@@ -1,0 +1,6 @@
+tools/
+__pycache__/
+# originals as delivered (the unpacked models are committed)
+models/*.zip
+models/predict.py
+*.jpeg
