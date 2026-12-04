@@ -8,6 +8,8 @@ sad or surprise.
 
 ## How it works
 
+<p align="center"><img src="docs/architecture.svg" alt="Video goes through OpenFace and a face model, audio through COVAREP and a voice model; their probabilities are averaged into one of seven emotions"></p>
+
 1. **Face:** [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) measures facial action units,
    gaze and head pose in every frame of the video.
 2. **Voice:** [COVAREP](https://covarep.github.io/covarep/) measures 74 voice features from the audio.
@@ -32,26 +34,6 @@ Without Docker (Linux or WSL, with [miniforge](https://github.com/conda-forge/mi
 
 Then open http://localhost:7860.
 
-## Deploy
-
-The app needs a host that runs a Docker container, such as Hugging Face Spaces (Docker), Render,
-Railway or Google Cloud Run. Serverless hosts like Vercel won't work: OpenFace and COVAREP are large
-native programs, and one prediction takes a couple of minutes.
-
-On **Hugging Face Spaces**, create a Space with the Docker SDK, push this repository to it, and put
-this at the top of the Space's `README.md`:
-
-```yaml
----
-title: Eha'a
-sdk: docker
-app_port: 7860
----
-```
-
-Optional settings (environment variables): `MAX_SECONDS` (how much of each upload is analysed,
-default 30), `MAX_UPLOAD_MB` (default 100), `WORKERS` (jobs at the same time, default 1).
-
 ## Project layout
 
 ```
@@ -63,6 +45,10 @@ scripts/            setup, and a check against CMU-MOSEI
 notebooks/g11.ipynb data preparation and model training
 docs/NOTES.md       technical notes
 ```
+
+## About
+
+Eha'a is our capstone project for the AI Course at Samsung Innovation Campus (2026).
 
 ## Credits
 

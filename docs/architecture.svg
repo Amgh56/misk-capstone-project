@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="brand" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#4a5bd8"/>
+      <stop offset="1" stop-color="#1aa3b5"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8a93a6"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="270" rx="16" fill="#ffffff"/>
+
+  <!-- column headings -->
+  <g font-size="12" fill="#8a93a6" text-anchor="middle" letter-spacing="1">
+    <text x="80" y="24">INPUT</text>
+    <text x="280" y="24">FEATURES</text>
+    <text x="505" y="24">MODELS</text>
+    <text x="700" y="24">FUSION</text>
+    <text x="860" y="24">OUTPUT</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#8a93a6" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+    <line x1="140" y1="75" x2="178" y2="75"/>
+    <line x1="140" y1="195" x2="178" y2="195"/>
+    <line x1="380" y1="75" x2="418" y2="75"/>
+    <line x1="380" y1="195" x2="418" y2="195"/>
+    <path d="M590 75 C610 75 610 120 628 120"/>
+    <path d="M590 195 C610 195 610 150 628 150"/>
+    <line x1="770" y1="135" x2="808" y2="135"/>
+  </g>
+  <g font-size="10.5" fill="#8a93a6" text-anchor="middle">
+    <text x="399" y="67">clip</text><text x="399" y="91">mean</text>
+    <text x="399" y="187">clip</text><text x="399" y="211">mean</text>
+  </g>
+
+  <!-- face row -->
+  <rect x="20" y="40" width="120" height="70" rx="10" fill="#eef0fc" stroke="#4a5bd8" stroke-width="1.5"/>
+  <text x="80" y="72" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">Video</text>
+  <text x="80" y="92" font-size="12" fill="#5b6475" text-anchor="middle">face</text>
+
+  <rect x="180" y="40" width="200" height="70" rx="10" fill="#eef0fc" stroke="#4a5bd8" stroke-width="1.5"/>
+  <text x="280" y="64" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">OpenFace</text>
+  <text x="280" y="83" font-size="12" fill="#5b6475" text-anchor="middle">46 features per frame</text>
+  <text x="280" y="99" font-size="12" fill="#5b6475" text-anchor="middle">action units, gaze, head pose</text>
+
+  <rect x="420" y="40" width="170" height="70" rx="10" fill="#eef0fc" stroke="#4a5bd8" stroke-width="1.5"/>
+  <text x="505" y="72" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">Face model</text>
+  <text x="505" y="92" font-size="12" fill="#5b6475" text-anchor="middle">logistic regression</text>
+
+  <!-- voice row -->
+  <rect x="20" y="160" width="120" height="70" rx="10" fill="#e7f6f8" stroke="#1aa3b5" stroke-width="1.5"/>
+  <text x="80" y="192" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">Audio</text>
+  <text x="80" y="212" font-size="12" fill="#5b6475" text-anchor="middle">voice</text>
+
+  <rect x="180" y="160" width="200" height="70" rx="10" fill="#e7f6f8" stroke="#1aa3b5" stroke-width="1.5"/>
+  <text x="280" y="184" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">COVAREP</text>
+  <text x="280" y="203" font-size="12" fill="#5b6475" text-anchor="middle">74 features per 10 ms</text>
+  <text x="280" y="219" font-size="12" fill="#5b6475" text-anchor="middle">pitch, voice quality, spectrum</text>
+
+  <rect x="420" y="160" width="170" height="70" rx="10" fill="#e7f6f8" stroke="#1aa3b5" stroke-width="1.5"/>
+  <text x="505" y="192" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">Voice model</text>
+  <text x="505" y="212" font-size="12" fill="#5b6475" text-anchor="middle">logistic regression</text>
+
+  <!-- fusion -->
+  <rect x="630" y="95" width="140" height="80" rx="10" fill="#f3f4f8" stroke="#1b2a5c" stroke-width="1.5"/>
+  <text x="700" y="124" font-size="16" font-weight="bold" fill="#1b2a5c" text-anchor="middle">Late fusion</text>
+  <text x="700" y="144" font-size="12" fill="#5b6475" text-anchor="middle">average the two</text>
+  <text x="700" y="160" font-size="12" fill="#5b6475" text-anchor="middle">probability sets</text>
+
+  <!-- output -->
+  <rect x="810" y="95" width="100" height="80" rx="10" fill="url(#brand)"/>
+  <text x="860" y="130" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Emotion</text>
+  <text x="860" y="150" font-size="12" fill="#ffffff" text-anchor="middle">1 of 7</text>
+
+  <text x="460" y="258" font-size="11" fill="#8a93a6" text-anchor="middle">anger · disgust · fear · happy · neutral · sad · surprise   |   models trained on CMU-MOSEI</text>
+</svg>

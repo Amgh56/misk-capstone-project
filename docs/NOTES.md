@@ -22,6 +22,17 @@ upload ─► ehaa/prepare.py ─► X_face (46) / X_voice (74) ─► ehaa/mode
   what the loader produces, the models are disabled. If its scikit-learn version differs from the
   installed one, there's a warning. Use scikit-learn **1.6.1**, which is pinned in `environment.yml`.
 
+## Settings
+
+The web app reads these environment variables:
+
+| Variable | What it sets | Default |
+|---|---|---|
+| `MAX_SECONDS` | How much of each upload is analysed, in seconds | 30 |
+| `MAX_UPLOAD_MB` | Largest upload accepted, in MB | 100 |
+| `WORKERS` | How many jobs run at the same time | 1 |
+| `PORT` | Port the server listens on | 7860 |
+
 ## Swapping in other models
 
 Drop files into `models/`; file names don't matter. Each model's input size tells the socket what it
