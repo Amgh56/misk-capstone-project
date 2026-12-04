@@ -49,6 +49,13 @@ While it works, the page shows the current step and a running timer:
 3. **Prediction:** the face model and the voice model each give a probability for every emotion, and the
    app averages the two. Both models were trained on the [CMU-MOSEI](http://multicomp.cs.cmu.edu/resources/cmu-mosei-dataset/) dataset.
 
+## Analysis and training
+
+The data preparation, analysis and model training were done in
+[notebooks/Final Notebook.ipynb](notebooks/Final%20Notebook.ipynb). It compares face-only, voice-only,
+early-fusion and late-fusion models. Early and late fusion performed about the same, so the app uses
+late fusion.
+
 ## Run it
 
 With Docker:
@@ -75,7 +82,7 @@ static/             web page and logo
 ehaa/               feature extraction and model loading
 models/             trained models
 scripts/            setup, and a check against CMU-MOSEI
-notebooks/g11.ipynb data preparation and model training
+notebooks/          data preparation, analysis and model training
 docs/NOTES.md       technical notes
 ```
 
