@@ -48,7 +48,9 @@ docs/NOTES.md       technical notes
 
 ## About
 
-Eha'a is our capstone project for the AI Course at Samsung Innovation Campus (2026).
+Eha'a studies whether reading the face and the voice together recognises emotion better than either
+one alone. It was built as our capstone project for the Misk × Samsung Innovation Campus AI Course
+(2026).
 
 ## Credits
 
